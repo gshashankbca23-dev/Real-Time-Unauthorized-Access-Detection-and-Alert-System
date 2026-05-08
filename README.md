@@ -1,0 +1,2 @@
+# Real-Time-Unauthorized-Access-Detection-and-Alert-System
+Real-time detection of unauthorized access and alerting system is an intelligent security system that detects any intrusion in real-time using AI technology. It uses technologies such as Python, OpenCV, and facial recognition for detecting any unauthorized entry and sending alerts instantly to users in the form of notifications and alarms.
