@@ -1,0 +1,12 @@
+{
+  "name": "AlertEye",
+  "description": "A high-performance surveillance and analytics system featuring real-time object detection, tracking, and AI-powered security insights.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Vision Analysis",
+    "Real-time Tracking",
+    "Predictive Analytics"
+  ]
+}
